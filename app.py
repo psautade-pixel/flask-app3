@@ -2,6 +2,6 @@ from flask import Flask
 app = Flask(__name__)
 @app.route("/")
 def home():
- return "hello cloud"  
-if __name__ == " Main ":
+ return "WELCOME";
+if __name__ == "__main__":
  app.run()
